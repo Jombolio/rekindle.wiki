@@ -20,6 +20,7 @@ Rekindle is a self-hosted comic, manga, and book server. Run the server on any m
 
 | Guide | Description |
 |-------|-------------|
+| [Reading Modes](Reading-Modes) | Paged, scroll, double-page, RTL/LTR, zoom, and how covers work |
 | [Metadata APIs](Metadata-APIs) | Fetch series info from ComicVine, MyAnimeList, and AniList |
 | [User Permissions](User-Permissions) | Permission levels and what each one unlocks |
 | [Building from Source](Building-from-Source) | Build the server and client yourself |
