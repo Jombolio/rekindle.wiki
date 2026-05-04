@@ -18,7 +18,7 @@ Libraries are assigned a type when created. The type controls the default readin
 |------|--------------------------|-----------------|
 | Comics | Left-to-right | ComicVine |
 | Manga | Right-to-left | MyAnimeList → AniList |
-| Books | Left-to-right | NONE |
+| Books | Left-to-right | — |
 
 Reading direction can be toggled at any time inside the reader and is remembered per archive.
 
