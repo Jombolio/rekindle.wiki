@@ -117,6 +117,6 @@ sc delete Rekindle
 
 ## Next Steps
 
-- [Configuration](Configuration) — change the port, data path, cache size, and more
-- [HTTPS](HTTPS) — expose the server securely over the internet
-- [First Connection & Setup](First-Connection-and-Setup) — connect a client and create the first admin account
+- [Configuration](Configuration) | Change the port, data path, cache size, and more
+- [HTTPS](HTTPS) | Expose the server securely over the internet
+- [First Connection & Setup](First-Connection-and-Setup) | Connect a client and create the first admin account
