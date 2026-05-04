@@ -1,6 +1,6 @@
 # Metadata APIs
 
-Rekindle can automatically fetch series information — synopsis, genres, score, publication year, and status — from third-party databases. This appears as an "About" card at the top of any manga or comic series view.
+Rekindle can automatically fetch series information; synopsis, genres, score, publication year, and status from third-party databases. This appears as an "About" card at the top of any manga or comic series view.
 
 Metadata is stored in the server's local database after the first scrape. It is never silently overwritten; if a re-scrape returns different data, a diff dialog lets you choose which version to keep.
 
@@ -64,7 +64,7 @@ AniList is used automatically as a fallback when MAL is not configured or return
 
 ## Scraping metadata for a series
 
-1. Navigate to any manga or comic **series** (the folder view showing the list of issues — not an individual issue).
+1. Navigate to any manga or comic **series** (the folder view showing the list of issues, not an individual issue).
 2. An **About** card appears at the top of the issue list.
 3. As an admin, tap the **↻ (refresh)** icon in the About card.
 4. Rekindle queries the appropriate source and compares the result with any stored data:
@@ -79,6 +79,6 @@ AniList is used automatically as a fallback when MAL is not configured or return
 
 ## Tips
 
-- **Folder names matter.** Rekindle searches for metadata using the series folder name. If a folder is named `One Piece (Color)`, the `(Color)` part is automatically stripped before querying. Brackets are preserved — `[Oshi No Ko]` is searched as-is.
+- **Folder names matter.** Rekindle searches for metadata using the series folder name. If a folder is named `One Piece (Color)`, the `(Color)` part is automatically stripped before querying. Brackets are preserved, `[Oshi No Ko]` is searched as-is.
 - **No result?** Rename the folder to match the series title exactly as it appears on ComicVine or MyAnimeList, then re-scrape.
-- **Manual editing** is available to users with permission level 3 or higher — tap the pencil icon in the About card to edit any field directly without triggering a rescrape.
+- **Manual editing** is available to users with permission level 3 or higher, tap the pencil icon in the About card to edit any field directly without triggering a rescrape.
