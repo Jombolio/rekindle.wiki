@@ -6,9 +6,9 @@ Three options are available.
 
 ---
 
-## Option A — Caddy (recommended)
+## Option A | Caddy (recommended)
 
-[Caddy](https://caddyserver.com) is the simplest option. It automatically obtains and renews a Let's Encrypt certificate for your domain — no manual certificate management required.
+[Caddy](https://caddyserver.com) is the simplest option. It automatically obtains and renews a Let's Encrypt certificate for your domain, no manual certificate management required.
 
 ### Prerequisites
 
@@ -32,7 +32,7 @@ your.domain.com {
 }
 ```
 
-The extended `write_timeout` is important — without it, large archive uploads (several hundred MB) may time out mid-transfer.
+The extended `write_timeout` is important, without it, large archive uploads (several hundred MB) may time out mid-transfer.
 
 ### Start Caddy
 
@@ -44,7 +44,7 @@ Caddy handles port 80/443 and forwards traffic to Rekindle on 8080. Your server 
 
 ---
 
-## Option B — Nginx
+## Option B | Nginx
 
 If you prefer Nginx, you must raise the body size limit and extend the proxy timeouts. The Nginx defaults (`client_max_body_size 1m` and a 60-second read timeout) will cause large uploads to fail mid-transfer.
 
@@ -82,7 +82,7 @@ server {
 
 ---
 
-## Option C — Kestrel direct TLS
+## Option C | Kestrel direct TLS
 
 If you already have a PEM certificate and key and do not want to run a reverse proxy, configure Kestrel to serve HTTPS directly in `appsettings.json`:
 
@@ -105,7 +105,7 @@ If you already have a PEM certificate and key and do not want to run a reverse p
 
 Place `cert.pem` and `key.pem` in the same directory as the server binary, then restart.
 
-Certificate renewal is your responsibility — Kestrel will not renew certificates automatically.
+Certificate renewal is your responsibility, Kestrel will not renew certificates automatically.
 
 ---
 
