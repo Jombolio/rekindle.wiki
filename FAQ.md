@@ -65,7 +65,7 @@ Check the following:
 1. The server is running and shows no errors in its console output.
 2. You are using the correct IP address and port (default `8080`).
 3. The server is reachable from the client's network (try `curl http://SERVER_IP:8080` or open it in a browser).
-4. If connecting from outside your local network, ensure the port is forwarded and (ideally) HTTPS is configured — see [HTTPS](HTTPS).
+4. If connecting from outside your local network, ensure the port is forwarded and (ideally) HTTPS is configured, see [HTTPS](HTTPS).
 5. If running a firewall on the server machine, allow inbound connections on port 8080 (or whichever port you configured).
 6. If running on a rented dedicated server or VPS, check the web-panel to ensure their web-based firewall is also configured.
 
