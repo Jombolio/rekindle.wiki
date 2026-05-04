@@ -40,7 +40,7 @@ On first launch, the server prints a one-time **setup token** to its console out
 
 The client will detect that no admin account exists and prompt you for this token. Enter it, then choose a username and password for your admin account.
 
-> If you missed the token, restart the server — it will print a new one as long as no admin account exists.
+> If you missed the token, restart the server, it will print a new one as long as no admin account exists.
 
 ---
 
@@ -59,7 +59,7 @@ The client will detect that no admin account exists and prompt you for this toke
 
 After creating the library, tap **Scan** next to it. The server will index all supported archive files in that folder and generate cover thumbnails.
 
-Large libraries may take a minute or two to scan. The scan runs in the background — you can start browsing as soon as the first items appear.
+Large libraries may take a minute or two to scan. The scan runs in the background, you can start browsing as soon as the first items appear.
 
 ---
 
