@@ -35,7 +35,7 @@ appsettings.json
 LICENSE
 ```
 
-The build is framework-dependent (requires the .NET 10 runtime on the target machine) but single-file — all managed assemblies are bundled into the binary.
+The build is framework-dependent (requires the .NET 10 runtime on the target machine) but single-file, all managed assemblies are bundled into the binary.
 
 ---
 
