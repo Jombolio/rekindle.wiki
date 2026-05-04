@@ -59,9 +59,9 @@ The default is set automatically based on the library type when you open an arch
 
 | Setting | Remembered per-archive | Session inheritance |
 |---------|------------------------|---------------------|
-| Reading direction | Yes, if explicitly toggled | No — stays at library default for new archives |
-| Double-page | Yes, if explicitly toggled | Yes — carries to the next archive in the session |
-| Scroll mode | Yes, if explicitly toggled | Yes — carries to the next archive in the session |
+| Reading direction | Yes, if explicitly toggled | No, stays at library default for new archives |
+| Double-page | Yes, if explicitly toggled | Yes, carries to the next archive in the session |
+| Scroll mode | Yes, if explicitly toggled | Yes, carries to the next archive in the session |
 
 Session inheritance means switching to double-page for one archive automatically applies it to the next chapter you open, without having to toggle it again. An explicit per-archive setting always takes priority.
 
@@ -75,7 +75,7 @@ Covers are generated automatically when a library is scanned. The server resizes
 
 You can override the auto-generated cover by providing a file named `rekindle-cover` or `cover` (any supported image extension: `.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.bmp`).
 
-**For a series folder** — place the file directly inside the series folder, next to the archive files:
+**For a series folder**, place the file directly inside the series folder, next to the archive files:
 
 ```
 /media/comics/Batman by Scott Snyder/
@@ -84,7 +84,7 @@ You can override the auto-generated cover by providing a file named `rekindle-co
     Batman Vol 2.cbz
 ```
 
-**Inside an archive** — include a file named `rekindle-cover.*` or `cover.*` as an entry inside the CBZ/CBR. It will be used instead of the first page regardless of sort order.
+**Inside an archive**, include a file named `rekindle-cover.*` or `cover.*` as an entry inside the CBZ/CBR. It will be used instead of the first page regardless of sort order.
 
 Priority is: `rekindle-cover.*` → `cover.*` → first image in the archive (fallback).
 
