@@ -55,11 +55,11 @@ The Android client is distributed through a custom F-Droid repository.
 
 [F-Droid](https://f-droid.org) is a free, open-source app store for Android. Unlike the Play Store it lets you add third-party repositories, which is how Rekindle is distributed.
 
-### Step 1 — Install F-Droid
+### Step 1 | Install F-Droid
 
 If you don't have F-Droid installed, download it from [f-droid.org](https://f-droid.org). Install the APK after allowing installation from unknown sources when prompted.
 
-### Step 2 — Add the Rekindle repository
+### Step 2 | Add the Rekindle repository
 
 1. Open **F-Droid**.
 2. Tap the **Settings** icon (bottom-right).
@@ -72,7 +72,7 @@ If you don't have F-Droid installed, download it from [f-droid.org](https://f-dr
 6. Tap **OK** (or **Add**).
 7. F-Droid will fetch the repository index. This may take a few seconds.
 
-### Step 3 — Install Rekindle
+### Step 3 | Install Rekindle
 
 1. Return to the F-Droid main screen.
 2. Pull down to refresh if the app does not appear immediately.
